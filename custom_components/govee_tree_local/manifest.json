@@ -1,0 +1,12 @@
+{
+  "domain": "govee_tree_local",
+  "name": "Govee Tree Local",
+  "codeowners": ["@gwmpvv5948-dot"],
+  "config_flow": true,
+  "documentation": "https://github.com/gwmpvv5948-dot/govee-tree-local",
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/gwmpvv5948-dot/govee-tree-local/issues",
+  "requirements": [],
+  "version": "0.1.1"
+}

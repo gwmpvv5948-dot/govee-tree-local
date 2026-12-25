@@ -1,0 +1,20 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "description": "H60B2 mit aktivierter LAN-Steuerung. Wenn Govee2MQTT Port 4002 belegt, die bestehende Matter-Lampe als lokale Statusquelle auswählen. Befehle gehen direkt an die angegebene IP-Adresse.",
+        "data": {
+          "host": "IPv4",
+          "matter": "Matter-Lampe"
+        }
+      }
+    },
+    "error": {
+      "invalid_host": "Private IPv4-Adresse erforderlich",
+      "port_busy": "UDP 4002 belegt. Matter-Lampe als Statusquelle konfigurieren."
+    },
+    "abort": {
+      "already_configured": "Bereits eingerichtet"
+    }
+  }
+}

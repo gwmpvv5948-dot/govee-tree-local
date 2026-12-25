@@ -1,0 +1,20 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "description": "Enable LAN control on the H60B2. If Govee2MQTT uses port 4002, select the existing Matter light as local status source. Commands go directly to the specified IP address.",
+        "data": {
+          "host": "IPv4",
+          "matter": "Matter Light"
+        }
+      }
+    },
+    "error": {
+      "invalid_host": "Enter a private IPv4 address",
+      "port_busy": "UDP 4002 in use. Configure a Matter light for status."
+    },
+    "abort": {
+      "already_configured": "Already configured"
+    }
+  }
+}

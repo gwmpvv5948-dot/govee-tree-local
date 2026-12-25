@@ -1,7 +1,12 @@
 {
   "domain": "govee_tree_local",
   "name": "Govee Tree Local",
-  "codeowners": ["@gwmpvv5948-dot"],
+  "categories": [
+    "lighting.bulbs_lamps"
+  ],
+  "codeowners": [
+    "@gwmpvv5948-dot"
+  ],
   "config_flow": true,
   "documentation": "https://github.com/gwmpvv5948-dot/govee-tree-local",
   "integration_type": "device",

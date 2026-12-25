@@ -1,15 +1,18 @@
-<img src="custom_components/govee_tree_local/brand/icon.png" width="96" alt="Govee Tree Local">
+<img src="https://raw.githubusercontent.com/gwmpvv5948-dot/govee-tree-local/main/custom_components/govee_tree_local/brand/icon.png" width="96" alt="Govee Tree Local">
 
 # Govee Tree Local v0.1.1
 
-Lokale Home-Assistant-Integration für die Govee Tree Floor Lamp H60B2. Die korrigierte Zuordnung muss nach Aktivierung am Gerät bestätigt werden. Das Projekt ist lokal für HACS vorbereitet. Die GitHub-Adressen im Manifest sind für eine mögliche spätere Veröffentlichung vorgesehen.
+Lokale Home-Assistant-Integration für die Govee Tree Floor Lamp H60B2. Die drei Leuchtenköpfe lassen sich einzeln ansteuern. Die Integration enthält 88 Herstellerszenen und acht lokale Animationen.
 
-## Installation und Einrichtung
+## Installation
 
-1. Den Ordner `custom_components/govee_tree_local` nach `/config/custom_components/` kopieren. Für die erstmalige Erkennung Home Assistant Core nach Freigabe neu starten.
-2. LAN-Steuerung der Lampe einschalten und ihr eine feste private IPv4-Adresse zuweisen. Nur im vertrauenswürdigen lokalen Netz verwenden. Die angegebenen Ports nicht ins Internet freigeben.
-3. Unter Einstellungen → Geräte & Dienste → Integration hinzufügen → Govee Tree Local die IPv4-Adresse der H60B2 angeben.
-4. Bei laufendem Govee2MQTT die zugehörige Matter-Lampe als Statusquelle auswählen. Andernfalls benötigt die direkte Statusabfrage den freien UDP-Port 4002. Die Steuerbefehle gehen in beiden Fällen direkt über UDP-Port 4003 an die Lampe. Im Matter-Modus zeigt der Verbindungssensor die Verfügbarkeit der Matter-Entität an. Die Erreichbarkeit des UDP-Befehlskanals kann davon abweichen.
+In HACS unter „Benutzerdefinierte Repositories“ die URL `https://github.com/gwmpvv5948-dot/govee-tree-local` als Integration hinzufügen und Govee Tree Local herunterladen. Alternativ den Ordner `custom_components/govee_tree_local` aus dem Release-Archiv nach `/config/custom_components/` kopieren. Anschließend Home Assistant Core neu starten.
+
+## Einrichtung
+
+1. LAN-Steuerung der Lampe einschalten und ihr eine feste private IPv4-Adresse zuweisen. Nur im vertrauenswürdigen lokalen Netz verwenden. Die angegebenen Ports nicht ins Internet freigeben.
+2. Unter Einstellungen → Geräte & Dienste → Integration hinzufügen → Govee Tree Local die IPv4-Adresse der H60B2 angeben.
+3. Bei laufendem Govee2MQTT die zugehörige Matter-Lampe als Statusquelle auswählen. Andernfalls benötigt die direkte Statusabfrage den freien UDP-Port 4002. Die Steuerbefehle gehen in beiden Fällen direkt über UDP-Port 4003 an die Lampe. Im Matter-Modus zeigt der Verbindungssensor die Verfügbarkeit der Matter-Entität an. Die Erreichbarkeit des UDP-Befehlskanals kann davon abweichen.
 
 ## Bedienung
 
@@ -22,4 +25,10 @@ Lokale Home-Assistant-Integration für die Govee Tree Floor Lamp H60B2. Die korr
 
 ## Projektstand
 
-Die Szenenparameter in `catalog.py` stammen aus dem vorhandenen lokalen H60B2-Katalog. Die Segmentsteuerung und Animationen basieren auf der vorhandenen AppDaemon-Steuerung. Die Kodierung der herstellerspezifischen Szenen orientiert sich am [Govee2MQTT-Protokoll](https://github.com/wez/govee2mqtt/blob/main/src/ble.rs). Vor Veröffentlichung die Verwendung der Herstellerdaten und die Projektmetadaten prüfen. Es wurde keine HACS-Validierung durchgeführt.
+Die Szenenparameter in `catalog.py` stammen aus dem vorhandenen lokalen H60B2-Katalog. Die Segmentsteuerung und Animationen basieren auf der vorhandenen AppDaemon-Steuerung. Die Kodierung der herstellerspezifischen Szenen orientiert sich am [Govee2MQTT-Protokoll](https://github.com/wez/govee2mqtt/blob/main/src/ble.rs).
+
+Die Kopfzuordnung wurde in v0.1.1 korrigiert und mit simulierten Befehlen geprüft. Eine erneute Sichtprüfung am Gerät steht aus. Die [HACS-Prüfung](https://github.com/gwmpvv5948-dot/govee-tree-local/actions/workflows/validate.yml) läuft bei jedem Push auf main.
+
+## Lizenz
+
+Der Projektcode steht unter der [MIT-Lizenz](LICENSE). Die Herstellerdaten in `catalog.py` sind von der Lizenzfreigabe des Projektcodes ausgenommen. Unabhängiges Community-Projekt ohne Verbindung zum Hersteller.

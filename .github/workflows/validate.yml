@@ -1,0 +1,17 @@
+name: HACS validation
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  integration:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Validate Govee Tree Local
+        uses: hacs/action@main
+        with:
+          category: integration
+          comment: "false"
